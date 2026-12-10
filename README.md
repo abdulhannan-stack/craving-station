@@ -1,2 +1,41 @@
 # craving-station 
 this is our new repo.
+
+
+GTA 6 --> 13 YEARS 
+
+developers
+
+task assign 
+
+managemnet tools jira 
+
+register 
+
+task assign jira 
+
+create branch 
+
+
+create history 
+
+signup 
+login
+forget pass 
+logout 
+
+merge 
+
+
+main 
+123456
+
+
+feature1 
+12345678
+
+
+delta 
+
+
+
