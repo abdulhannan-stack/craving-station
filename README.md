@@ -39,6 +39,9 @@ delta
 
 new change 
 
+epics
+sprints
+small features  
 
 main 
 123456
@@ -47,3 +50,6 @@ poc
 12345678910
 
 delta 78910
+
+
+modules ---> Agile ---> small problem ---> pieces ---> combine 
