@@ -53,3 +53,8 @@ delta 78910
 
 
 modules ---> Agile ---> small problem ---> pieces ---> combine 
+
+git add --> ready to commit --> undo 
+git commit -m ---> undo
+git push ---> undo 
+
